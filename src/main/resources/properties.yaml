@@ -8,5 +8,6 @@ https:
 # SSL/TLS Configuration properties
 tls.keyStore:
   type:            "pkcs12"
-  path:            "C:/keystore/aero-mule-domain.p12"
+  # path:            "C:/keystore/aero-mule-domain.p12"
+  path:            "${keyStore.file.path}"
   alias:           "server"
