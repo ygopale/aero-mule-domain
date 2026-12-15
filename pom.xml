@@ -17,7 +17,7 @@
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-clean-plugin</artifactId>
-                <version>3.1.0</version>
+                <version>3.5.0</version>
             </plugin>
             <plugin>
                 <groupId>org.mule.tools.maven</groupId>
@@ -33,10 +33,6 @@
                         <sharedLibrary>
                             <groupId>org.mule.connectors</groupId>
                             <artifactId>mule-http-connector</artifactId>
-                        </sharedLibrary>
-                        <sharedLibrary>
-                            <groupId>org.mule.modules</groupId>
-                            <artifactId>mule-apikit-module</artifactId>
                         </sharedLibrary>
                         <sharedLibrary>
                             <groupId>com.mulesoft.modules</groupId>
@@ -80,21 +76,15 @@
             <classifier>mule-plugin</classifier>
         </dependency>
         <dependency>
-            <groupId>org.mule.connectors</groupId>
-            <artifactId>mule-http-connector</artifactId>
-            <version>1.12.4</version>
-            <classifier>mule-plugin</classifier>
-        </dependency>
-        <dependency>
-            <groupId>org.mule.modules</groupId>
-            <artifactId>mule-apikit-module</artifactId>
-            <version>1.13.8</version>
-            <classifier>mule-plugin</classifier>
-        </dependency>
-        <dependency>
             <groupId>com.mulesoft.modules</groupId>
             <artifactId>mule-secure-configuration-property-module</artifactId>
             <version>1.4.1</version>
+            <classifier>mule-plugin</classifier>
+        </dependency>
+        <dependency>
+            <groupId>org.mule.connectors</groupId>
+            <artifactId>mule-http-connector</artifactId>
+            <version>1.13.0</version>
             <classifier>mule-plugin</classifier>
         </dependency>
     </dependencies>
