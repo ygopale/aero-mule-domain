@@ -1,22 +1,17 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-    xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/maven-v4_0_0.xsd">
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/maven-v4_0_0.xsd">
     <modelVersion>4.0.0</modelVersion>
-
     <groupId>com.mycompany</groupId>
     <artifactId>aero-mule-domain</artifactId>
     <version>1.0.0-SNAPSHOT</version>
     <packaging>mule-domain</packaging>
-
     <name>aero-mule-domain</name>
-
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
         <app.runtime>4.13.2</app.runtime>
         <mule.maven.plugin.version>4.10.3</mule.maven.plugin.version>
     </properties>
-
     <build>
         <plugins>
             <plugin>
@@ -30,12 +25,30 @@
                 <version>${mule.maven.plugin.version}</version>
                 <extensions>true</extensions>
                 <configuration>
+                    <sharedLibraries>
+                        <sharedLibrary>
+                            <groupId>org.mule.connectors</groupId>
+                            <artifactId>mule-sockets-connector</artifactId>
+                        </sharedLibrary>
+                        <sharedLibrary>
+                            <groupId>org.mule.connectors</groupId>
+                            <artifactId>mule-http-connector</artifactId>
+                        </sharedLibrary>
+                        <sharedLibrary>
+                            <groupId>org.mule.modules</groupId>
+                            <artifactId>mule-apikit-module</artifactId>
+                        </sharedLibrary>
+                        <sharedLibrary>
+                            <groupId>com.mulesoft.modules</groupId>
+                            <artifactId>mule-secure-configuration-property-module</artifactId>
+                        </sharedLibrary>
+                    </sharedLibraries>
                 </configuration>
             </plugin>
         </plugins>
     </build>
     <repositories>
-            <repository>
+        <repository>
             <id>anypoint-exchange-v3</id>
             <name>Anypoint Exchange</name>
             <url>https://maven.anypoint.mulesoft.com/api/v3/maven</url>
@@ -59,4 +72,30 @@
             </snapshots>
         </pluginRepository>
     </pluginRepositories>
+    <dependencies>
+        <dependency>
+            <groupId>org.mule.connectors</groupId>
+            <artifactId>mule-sockets-connector</artifactId>
+            <version>1.2.11</version>
+            <classifier>mule-plugin</classifier>
+        </dependency>
+        <dependency>
+            <groupId>org.mule.connectors</groupId>
+            <artifactId>mule-http-connector</artifactId>
+            <version>1.12.4</version>
+            <classifier>mule-plugin</classifier>
+        </dependency>
+        <dependency>
+            <groupId>org.mule.modules</groupId>
+            <artifactId>mule-apikit-module</artifactId>
+            <version>1.13.8</version>
+            <classifier>mule-plugin</classifier>
+        </dependency>
+        <dependency>
+            <groupId>com.mulesoft.modules</groupId>
+            <artifactId>mule-secure-configuration-property-module</artifactId>
+            <version>1.4.1</version>
+            <classifier>mule-plugin</classifier>
+        </dependency>
+    </dependencies>
 </project>

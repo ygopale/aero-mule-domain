@@ -54,3 +54,6 @@ velocity.log
 src/test/resources/embedded*/
 .mvn/
 .tmp/
+*.p12
+*.jks
+*.jceks

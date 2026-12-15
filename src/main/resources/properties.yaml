@@ -1,0 +1,12 @@
+# Standard application properties
+
+# HTTPS Listener Connector properties
+https:
+  host:            "0.0.0.0"
+  port:            "8081"
+  
+# SSL/TLS Configuration properties
+tls.keyStore:
+  type:            "pkcs12"
+  path:            "C:/keystore/aero-mule-domain.p12"
+  alias:           "server"
